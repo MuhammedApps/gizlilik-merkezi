@@ -3,6 +3,17 @@
 Android için **ücretsiz, reklamsız, açık kaynaklı (MIT)** gizlilik ve güvenlik kontrol merkezi. Veri toplamaz,
 `INTERNET` izni istemez, tamamen çevrimdışı çalışır. Arayüz Türkçedir; açık/koyu tema vardır.
 
+## Ekran görüntüleri
+<p>
+<img src="docs/screenshots/ana-ekran.png" width="200" alt="Ana ekran">
+<img src="docs/screenshots/izin-yoneticisi.png" width="200" alt="İzin yöneticisi">
+<img src="docs/screenshots/gizlilik-panosu.png" width="200" alt="Gizlilik panosu">
+<img src="docs/screenshots/ag-gizliligi.png" width="200" alt="Ağ gizliliği">
+</p>
+
+## İndirme
+APK dosyasını [Sürümler](../../releases/latest) sayfasından indirebilirsin.
+
 ## Özellikler (özellik kataloğu 1–13)
 | # | Bölüm | Uygulamada |
 |---|-------|-----------|
